@@ -20,7 +20,11 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-2xl font-bold text-navy">ISHVA <span className="text-orange">Chit Fund</span></h1>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/la2rb6nb_WhatsApp%20Image%202026-01-24%20at%2019.09.28.jpeg" 
+              alt="ISHVA Chit Fund" 
+              className="h-12 w-auto"
+            />
           </div>
 
           {/* Desktop Menu */}
