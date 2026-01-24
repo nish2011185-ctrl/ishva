@@ -1,5 +1,5 @@
 import React from 'react';
-import { IndianRupee, Calendar, Users, CheckCircle } from 'lucide-react';
+import { IndianRupee, Calendar, CheckCircle } from 'lucide-react';
 
 const Services = () => {
   const services = [
@@ -57,10 +57,10 @@ const Services = () => {
     <section id="services" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Our <span className="text-orange-600">Services</span>
+          <h2 className="text-4xl font-bold text-navy mb-4">
+            Our <span className="text-orange">Services</span>
           </h2>
-          <div className="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Choose from our range of chit fund plans designed to meet your financial needs. All plans run for 20 months with secure and transparent operations.
           </p>
@@ -73,14 +73,14 @@ const Services = () => {
             return (
               <div
                 key={index}
-                className="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-orange-600 hover:shadow-xl transition-all duration-300 group"
+                className="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-orange hover:shadow-xl transition-all duration-300 group"
               >
-                <div className="inline-flex items-center justify-center w-14 h-14 bg-orange-100 rounded-full mb-4 group-hover:bg-orange-600 transition-colors duration-300">
-                  <Icon className="text-orange-600 group-hover:text-white transition-colors duration-300" size={28} />
+                <div className="inline-flex items-center justify-center w-14 h-14 bg-orange-100 rounded-full mb-4 group-hover:bg-orange transition-colors duration-300">
+                  <Icon className="text-orange group-hover:text-white transition-colors duration-300" size={28} />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">{service.title}</h3>
+                <h3 className="text-xl font-bold text-navy mb-2">{service.title}</h3>
                 <div className="mb-4">
-                  <p className="text-3xl font-bold text-orange-600">{service.amount}</p>
+                  <p className="text-3xl font-bold text-orange">{service.amount}</p>
                   <p className="text-gray-600 flex items-center mt-2">
                     <Calendar size={16} className="mr-2" />
                     {service.duration}
@@ -89,7 +89,7 @@ const Services = () => {
                 <ul className="space-y-2">
                   {service.features.map((feature, idx) => (
                     <li key={idx} className="flex items-start text-gray-700 text-sm">
-                      <CheckCircle size={16} className="text-orange-600 mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle size={16} className="text-orange mr-2 mt-0.5 flex-shrink-0" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -106,7 +106,7 @@ const Services = () => {
           </p>
           <a
             href="#contact"
-            className="inline-flex items-center justify-center px-8 py-3 bg-orange-600 text-white font-semibold rounded-lg hover:bg-orange-700 transition-colors duration-300 shadow-md hover:shadow-lg"
+            className="inline-flex items-center justify-center px-8 py-3 bg-orange text-white font-semibold rounded-lg hover:bg-orange-dark transition-colors duration-300 shadow-md hover:shadow-lg"
           >
             Join Now
           </a>

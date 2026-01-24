@@ -46,10 +46,10 @@ const FAQ = () => {
     <section id="faq" className="py-20 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Frequently Asked <span className="text-orange-600">Questions</span>
+          <h2 className="text-4xl font-bold text-navy mb-4">
+            Frequently Asked <span className="text-orange">Questions</span>
           </h2>
-          <div className="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
           <p className="text-lg text-gray-600">
             Find answers to common questions about chit funds and our services.
           </p>
@@ -60,9 +60,9 @@ const FAQ = () => {
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              className="bg-white border-2 border-gray-200 rounded-lg px-6 hover:border-orange-600 transition-colors duration-300"
+              className="bg-white border-2 border-gray-200 rounded-lg px-6 hover:border-orange transition-colors duration-300"
             >
-              <AccordionTrigger className="text-left font-semibold text-gray-900 hover:text-orange-600">
+              <AccordionTrigger className="text-left font-semibold text-navy hover:text-orange">
                 {faq.question}
               </AccordionTrigger>
               <AccordionContent className="text-gray-700 leading-relaxed">

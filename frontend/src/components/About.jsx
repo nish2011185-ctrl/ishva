@@ -29,10 +29,10 @@ const About = () => {
     <section id="about" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            About <span className="text-orange-600">ISHVA Chit Fund</span>
+          <h2 className="text-4xl font-bold text-navy mb-4">
+            About <span className="text-orange">ISHVA Chit Fund</span>
           </h2>
-          <div className="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             ISHVA Chit Fund is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
           </p>
@@ -48,9 +48,9 @@ const About = () => {
                 className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 text-center"
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-orange-100 rounded-full mb-4">
-                  <Icon className="text-orange-600" size={32} />
+                  <Icon className="text-orange" size={32} />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">{feature.title}</h3>
+                <h3 className="text-xl font-semibold text-navy mb-2">{feature.title}</h3>
                 <p className="text-gray-600">{feature.description}</p>
               </div>
             );
@@ -59,7 +59,7 @@ const About = () => {
 
         {/* Mission Statement */}
         <div className="mt-16 bg-white p-8 rounded-xl shadow-md">
-          <h3 className="text-2xl font-bold text-orange-600 mb-4 text-center">Our Mission</h3>
+          <h3 className="text-2xl font-bold text-orange mb-4 text-center">Our Mission</h3>
           <p className="text-gray-700 text-center max-w-4xl mx-auto leading-relaxed">
             To empower individuals and families by providing accessible, transparent, and secure chit fund services that foster financial growth and stability. We are committed to building trust through ethical practices, exceptional service, and a customer-first approach.
           </p>
