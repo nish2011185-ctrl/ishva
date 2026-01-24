@@ -30,7 +30,7 @@ const FAQ = () => {
     },
     {
       question: 'How do I join ISHVA Chit Fund?',
-      answer: 'Joining is simple! Contact us through phone (9246350902, 9246350903), email (rishvachitfund@gmail.com), or fill out the contact form on our website. Our team will guide you through the registration process, explain the plans in detail, and help you choose the best option for your financial needs.'
+      answer: 'Joining is simple! Contact us through phone (9246350902, 9246350903), email (ishvachitfund@gmail.com), or fill out the contact form on our website. Our team will guide you through the registration process, explain the plans in detail, and help you choose the best option for your financial needs.'
     },
     {
       question: 'What documents are required to join?',
