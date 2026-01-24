@@ -20,7 +20,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-2xl font-bold text-orange-600">ISHVA Chit Fund</h1>
+            <h1 className="text-2xl font-bold text-navy">ISHVA <span className="text-orange">Chit Fund</span></h1>
           </div>
 
           {/* Desktop Menu */}
@@ -33,10 +33,10 @@ const Navbar = () => {
                 smooth={true}
                 duration={500}
                 offset={-70}
-                className="text-gray-700 hover:text-orange-600 cursor-pointer font-medium transition-colors duration-300 relative group"
+                className="text-navy hover:text-orange cursor-pointer font-medium transition-colors duration-300 relative group"
               >
                 {item.name}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-orange-600 transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-orange transition-all duration-300 group-hover:w-full"></span>
               </Link>
             ))}
           </div>
@@ -45,7 +45,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-gray-700 hover:text-orange-600 focus:outline-none"
+              className="text-navy hover:text-orange focus:outline-none"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -66,7 +66,7 @@ const Navbar = () => {
                 duration={500}
                 offset={-70}
                 onClick={() => setIsOpen(false)}
-                className="block px-3 py-2 text-gray-700 hover:text-orange-600 hover:bg-orange-50 rounded-md cursor-pointer font-medium transition-colors duration-300"
+                className="block px-3 py-2 text-navy hover:text-orange hover:bg-orange-50 rounded-md cursor-pointer font-medium transition-colors duration-300"
               >
                 {item.name}
               </Link>
