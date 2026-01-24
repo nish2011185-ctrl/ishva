@@ -49,10 +49,10 @@ const Contact = () => {
     <section id="contact" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            <span className="text-orange-600">Contact</span> Us
+          <h2 className="text-4xl font-bold text-navy mb-4">
+            <span className="text-orange">Contact</span> Us
           </h2>
-          <div className="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Ready to start your financial journey with ISHVA Chit Fund? Get in touch with us today.
           </p>
@@ -62,7 +62,7 @@ const Contact = () => {
           {/* Contact Information */}
           <div className="space-y-8">
             <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Get In Touch</h3>
+              <h3 className="text-2xl font-bold text-navy mb-6">Get In Touch</h3>
               <p className="text-gray-600 mb-8">
                 Have questions or want to learn more about our chit fund plans? We're here to help. Reach out to us through any of the following channels.
               </p>
@@ -72,11 +72,11 @@ const Contact = () => {
               <div className="flex items-start space-x-4">
                 <div className="flex-shrink-0">
                   <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                    <Phone className="text-orange-600" size={24} />
+                    <Phone className="text-orange" size={24} />
                   </div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
+                  <h4 className="font-semibold text-navy mb-1">Phone</h4>
                   <p className="text-gray-600">9246350902</p>
                   <p className="text-gray-600">9246350903</p>
                 </div>
@@ -85,11 +85,11 @@ const Contact = () => {
               <div className="flex items-start space-x-4">
                 <div className="flex-shrink-0">
                   <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                    <Mail className="text-orange-600" size={24} />
+                    <Mail className="text-orange" size={24} />
                   </div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
+                  <h4 className="font-semibold text-navy mb-1">Email</h4>
                   <p className="text-gray-600">ishvachitfund@gmail.com</p>
                 </div>
               </div>
@@ -97,11 +97,11 @@ const Contact = () => {
               <div className="flex items-start space-x-4">
                 <div className="flex-shrink-0">
                   <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                    <MapPin className="text-orange-600" size={24} />
+                    <MapPin className="text-orange" size={24} />
                   </div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Office Hours</h4>
+                  <h4 className="font-semibold text-navy mb-1">Office Hours</h4>
                   <p className="text-gray-600">Monday - Saturday: 9:00 AM - 6:00 PM</p>
                   <p className="text-gray-600">Sunday: Closed</p>
                 </div>
@@ -113,7 +113,7 @@ const Contact = () => {
           <div className="bg-white rounded-xl shadow-lg p-8">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label htmlFor="name" className="block text-sm font-semibold text-gray-700 mb-2">
+                <label htmlFor="name" className="block text-sm font-semibold text-navy mb-2">
                   Full Name *
                 </label>
                 <Input
@@ -129,7 +129,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="phone" className="block text-sm font-semibold text-gray-700 mb-2">
+                <label htmlFor="phone" className="block text-sm font-semibold text-navy mb-2">
                   Phone Number *
                 </label>
                 <Input
@@ -145,7 +145,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="email" className="block text-sm font-semibold text-gray-700 mb-2">
+                <label htmlFor="email" className="block text-sm font-semibold text-navy mb-2">
                   Email Address *
                 </label>
                 <Input
@@ -161,7 +161,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="interestedAmount" className="block text-sm font-semibold text-gray-700 mb-2">
+                <label htmlFor="interestedAmount" className="block text-sm font-semibold text-navy mb-2">
                   Interested Amount *
                 </label>
                 <select
@@ -170,7 +170,7 @@ const Contact = () => {
                   required
                   value={formData.interestedAmount}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-600 focus:border-transparent"
+                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange focus:border-transparent"
                 >
                   <option value="">Select amount</option>
                   {amountOptions.map((amount, index) => (
@@ -180,7 +180,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-sm font-semibold text-gray-700 mb-2">
+                <label htmlFor="message" className="block text-sm font-semibold text-navy mb-2">
                   Message
                 </label>
                 <Textarea
@@ -196,7 +196,7 @@ const Contact = () => {
 
               <Button
                 type="submit"
-                className="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-lg transition-colors duration-300 flex items-center justify-center"
+                className="w-full bg-orange hover:bg-orange-dark text-white font-semibold py-3 rounded-lg transition-colors duration-300 flex items-center justify-center"
               >
                 <Send className="mr-2" size={20} />
                 Submit
