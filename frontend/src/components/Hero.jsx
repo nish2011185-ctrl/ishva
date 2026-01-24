@@ -8,8 +8,8 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
-              Trusted Chit Fund Services from <span className="text-orange-600">₹5 Lakhs to ₹1 Crore</span>
+            <h1 className="text-4xl md:text-5xl font-bold text-navy leading-tight">
+              Trusted Chit Fund Services from <span className="text-orange">₹5 Lakhs to ₹1 Crore</span>
             </h1>
             <p className="text-lg text-gray-600">
               Secure, transparent, and reliable chit fund plans designed for your financial growth. Join thousands of satisfied members across India.
@@ -17,14 +17,14 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="tel:9246350902"
-                className="inline-flex items-center justify-center px-6 py-3 bg-orange-600 text-white font-semibold rounded-lg hover:bg-orange-700 transition-colors duration-300 shadow-md hover:shadow-lg"
+                className="inline-flex items-center justify-center px-6 py-3 bg-orange text-white font-semibold rounded-lg hover:bg-orange-dark transition-colors duration-300 shadow-md hover:shadow-lg"
               >
                 <Phone className="mr-2" size={20} />
                 Call Now
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center px-6 py-3 bg-white text-orange-600 font-semibold rounded-lg border-2 border-orange-600 hover:bg-orange-50 transition-colors duration-300"
+                className="inline-flex items-center justify-center px-6 py-3 bg-white text-navy font-semibold rounded-lg border-2 border-navy hover:bg-gray-50 transition-colors duration-300"
               >
                 <Mail className="mr-2" size={20} />
                 Contact Us
@@ -32,8 +32,8 @@ const Hero = () => {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <div className="flex items-center space-x-2">
-                <Phone size={18} className="text-orange-600" />
-                <span className="text-gray-700 font-medium">9246350902, 9246350903</span>
+                <Phone size={18} className="text-orange" />
+                <span className="text-navy font-medium">9246350902, 9246350903</span>
               </div>
             </div>
           </div>
@@ -48,9 +48,9 @@ const Hero = () => {
               />
             </div>
             {/* Stats Overlay */}
-            <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg border-t-4 border-orange-600">
-              <p className="text-3xl font-bold text-orange-600">20 Months</p>
-              <p className="text-gray-600 font-medium">Duration Period</p>
+            <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg border-t-4 border-orange">
+              <p className="text-3xl font-bold text-orange">20 Months</p>
+              <p className="text-navy font-medium">Duration Period</p>
             </div>
           </div>
         </div>
