@@ -17,14 +17,18 @@ const Navbar = () => {
   return (
     <nav className="bg-white shadow-md fixed w-full top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <div className="flex-shrink-0">
+        <div className="flex justify-between items-center h-20">
+          {/* Logo with Business Name */}
+          <div className="flex items-center space-x-3">
             <img 
               src="https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/la2rb6nb_WhatsApp%20Image%202026-01-24%20at%2019.09.28.jpeg" 
               alt="ISHVA Chit Fund" 
-              className="h-12 w-auto"
+              className="h-16 w-auto"
             />
+            <div className="flex flex-col">
+              <h1 className="text-2xl font-bold text-navy leading-tight">ISHVA</h1>
+              <p className="text-sm font-semibold text-orange">Chit Fund</p>
+            </div>
           </div>
 
           {/* Desktop Menu */}
@@ -36,7 +40,7 @@ const Navbar = () => {
                 spy={true}
                 smooth={true}
                 duration={500}
-                offset={-70}
+                offset={-80}
                 className="text-navy hover:text-orange cursor-pointer font-medium transition-colors duration-300 relative group"
               >
                 {item.name}
@@ -68,7 +72,7 @@ const Navbar = () => {
                 spy={true}
                 smooth={true}
                 duration={500}
-                offset={-70}
+                offset={-80}
                 onClick={() => setIsOpen(false)}
                 className="block px-3 py-2 text-navy hover:text-orange hover:bg-orange-50 rounded-md cursor-pointer font-medium transition-colors duration-300"
               >
