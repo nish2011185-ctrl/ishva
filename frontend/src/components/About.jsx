@@ -35,11 +35,11 @@ const About = () => {
             </span>
           </div>
           <h2 className="text-5xl font-bold text-navy mb-6">
-            About <span className="text-orange">ISHVA Chit Fund</span>
+            About <span className="text-orange">ISHVA Chit Fund Private Limited</span>
           </h2>
           <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            ISHVA Chit Fund is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
+            ISHVA Chit Fund Private Limited is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
           </p>
         </div>
 
