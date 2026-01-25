@@ -30,7 +30,7 @@ const FAQ = () => {
     },
     {
       question: 'How do I join ISHVA Chit Fund?',
-      answer: 'Joining is simple! Contact us through phone (9246350902, 9246350903), email (ishvachitfund@gmail.com), or fill out the contact form on our website. Our team will guide you through the registration process, explain the plans in detail, and help you choose the best option for your financial needs.'
+      answer: 'Joining is simple! Contact us through phone (9246350903 - Primary, 9246350902 - Alternate), email (ishvachitfund@gmail.com), or fill out the contact form on our website. Our team will guide you through the registration process, explain the plans in detail, and help you choose the best option for your financial needs.'
     },
     {
       question: 'What documents are required to join?',
@@ -43,14 +43,19 @@ const FAQ = () => {
   ];
 
   return (
-    <section id="faq" className="py-20 bg-white">
+    <section id="faq" className="py-24 bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">
+        <div className="text-center mb-20">
+          <div className="inline-block mb-4">
+            <span className="px-4 py-2 bg-orange-50 text-orange rounded-full text-sm font-semibold border border-orange-200">
+              Common Questions
+            </span>
+          </div>
+          <h2 className="text-5xl font-bold text-navy mb-6">
             Frequently Asked <span className="text-orange">Questions</span>
           </h2>
-          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
-          <p className="text-lg text-gray-600">
+          <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
+          <p className="text-xl text-gray-600 leading-relaxed">
             Find answers to common questions about chit funds and our services.
           </p>
         </div>
@@ -60,17 +65,31 @@ const FAQ = () => {
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              className="bg-white border-2 border-gray-200 rounded-lg px-6 hover:border-orange transition-colors duration-300"
+              className="bg-white border-2 border-gray-200 rounded-2xl px-8 py-2 hover:border-orange hover:shadow-lg transition-all duration-300"
             >
-              <AccordionTrigger className="text-left font-semibold text-navy hover:text-orange">
+              <AccordionTrigger className="text-left font-bold text-navy hover:text-orange text-lg py-6">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-gray-700 leading-relaxed">
+              <AccordionContent className="text-gray-700 leading-relaxed text-base pb-6">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
+
+        {/* Contact CTA */}
+        <div className="mt-16 text-center bg-gradient-to-r from-orange-50 to-orange-100 rounded-3xl p-10 border-2 border-orange-200">
+          <h3 className="text-2xl font-bold text-navy mb-4">Still have questions?</h3>
+          <p className="text-gray-700 mb-6 text-lg">
+            Our team is here to help. Contact us for personalized assistance.
+          </p>
+          <a
+            href="tel:9246350903"
+            className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300"
+          >
+            Call Us: 9246350903
+          </a>
+        </div>
       </div>
     </section>
   );
