@@ -20,12 +20,13 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-20">
           {/* Logo with Business Name */}
           <div className="flex items-center space-x-3">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/la2rb6nb_WhatsApp%20Image%202026-01-24%20at%2019.09.28.jpeg" 
-              alt="ISHVA Chit Fund" 
-              className="h-16 w-auto"
-              style={{ mixBlendMode: 'multiply' }}
-            />
+            <div className="bg-white p-2 rounded-lg shadow-sm">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/la2rb6nb_WhatsApp%20Image%202026-01-24%20at%2019.09.28.jpeg" 
+                alt="ISHVA Chit Fund" 
+                className="h-12 w-auto"
+              />
+            </div>
             <div className="flex flex-col">
               <h1 className="text-2xl font-bold text-navy leading-tight">ISHVA Chit Fund</h1>
               <p className="text-xs font-semibold text-gray-600">Private Limited</p>
