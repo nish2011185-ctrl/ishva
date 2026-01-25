@@ -22,7 +22,7 @@ const FAQ = () => {
     },
     {
       question: 'Is my investment secure with ISHVA?',
-      answer: 'Yes, absolutely. ISHVA Chit Fund operates with complete transparency and follows all legal and regulatory requirements. We maintain proper documentation, conduct regular audits, and ensure that all transactions are secure. Your financial security is our top priority.'
+      answer: 'Yes, absolutely. ISHVA Chit Fund Private Limited operates with complete transparency and follows all legal and regulatory requirements. We maintain proper documentation, conduct regular audits, and ensure that all transactions are secure. Your financial security is our top priority.'
     },
     {
       question: 'What is the duration of the chit fund plans?',
