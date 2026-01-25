@@ -15,7 +15,7 @@ const Hero = () => {
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-navy leading-tight">
               Trusted Chit Fund Services from{' '}
-              <span className="text-orange bg-gradient-to-r from-orange-500 to-orange-600 bg-clip-text text-transparent">
+              <span className="text-navy">
                 ₹5 Lakhs to ₹1 Crore
               </span>
             </h1>
