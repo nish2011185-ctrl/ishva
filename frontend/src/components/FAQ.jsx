@@ -14,7 +14,7 @@ const FAQ = () => {
     },
     {
       question: 'How does ISHVA Chit Fund work?',
-      answer: 'ISHVA Chit Fund operates on a 20-month cycle. Members contribute monthly installments based on their chosen plan (₹5 Lakhs to ₹1 Crore). Each month, an auction is conducted where members can bid for the pooled amount. The process is transparent, secure, and follows all regulatory guidelines.'
+      answer: 'ISHVA Chit Fund Private Limited operates on a 20-month cycle. Members contribute monthly installments based on their chosen plan (₹5 Lakhs, ₹10 Lakhs, ₹25 Lakhs, ₹30 Lakhs, ₹50 Lakhs, or ₹1 Crore). Each month, an auction is conducted where members can bid for the pooled amount. The process is transparent, secure, and follows all regulatory guidelines.'
     },
     {
       question: 'What are the benefits of joining a chit fund?',
