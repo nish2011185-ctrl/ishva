@@ -13,9 +13,8 @@ const Hero = () => {
                 Trusted Financial Partner
               </span>
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold leading-tight">
-              <span className="text-navy">Trusted</span> <span className="text-orange">Chit Fund</span> <span className="text-navy">Services from</span>{' '}
-              <span className="text-orange">₹5 Lakhs</span> <span className="text-navy">to</span> <span className="text-orange">₹1 Crore</span>
+            <h1 className="text-5xl md:text-6xl font-bold text-navy leading-tight">
+              Trusted Chit Fund Services from ₹5 Lakhs to ₹1 Crore
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
               Secure, transparent, and reliable chit fund plans designed for your financial growth. Join thousands of satisfied members across India.
