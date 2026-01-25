@@ -3,7 +3,7 @@ import { MessageCircle } from 'lucide-react';
 
 const WhatsAppButton = () => {
   const phoneNumber = '919246350903'; // WhatsApp format: country code + number (without +)
-  const message = encodeURIComponent('Hello! I am interested in learning more about ISHVA Chit Fund services.');
+  const message = encodeURIComponent('Hello! I am interested in learning more about ISHVA Chit Fund Private Limited services.');
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 
   return (
