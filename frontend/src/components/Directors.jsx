@@ -26,10 +26,10 @@ const Directors = () => {
               Leadership
             </span>
           </div>
-          <h2 className="text-5xl font-bold text-navy mb-6">
-            Our <span className="text-navy">Directors</span>
+          <h2 className="text-5xl font-bold mb-6">
+            <span className="text-navy">Our</span> <span className="text-orange">Directors</span>
           </h2>
-          <div className="w-32 h-1.5 bg-navy mx-auto mb-8 rounded-full"></div>
+          <div className="w-32 h-1.5 bg-orange mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             Meet the leadership behind ISHVA Chit Fund Private Limited, committed to excellence and ethical financial services.
           </p>
