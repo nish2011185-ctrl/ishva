@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, CheckCircle2 } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle2, MessageCircle } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
@@ -7,6 +7,7 @@ import { useToast } from '../hooks/use-toast';
 
 const Contact = () => {
   const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -20,11 +21,35 @@ const Contact = () => {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
+  const generateWhatsAppMessage = () => {
+    const timestamp = new Date().toLocaleString('en-IN', {
+      dateStyle: 'medium',
+      timeStyle: 'short'
+    });
+    
+    const message = `*New Inquiry - ISHVA Chit Fund*
+━━━━━━━━━━━━━━━━━━━━
+
+*👤 Name:* ${formData.name}
+*📞 Phone:* ${formData.phone}
+*📧 Email:* ${formData.email}
+*💰 Interested Amount:* ${formData.interestedAmount}
+
+*💬 Message:*
+${formData.message || 'No additional message'}
+
+━━━━━━━━━━━━━━━━━━━━
+📅 Submitted: ${timestamp}`;
+    
+    return encodeURIComponent(message);
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setIsSubmitting(true);
     
     try {
-      // Call backend API
+      // Save to database first
       const response = await fetch(`${process.env.REACT_APP_BACKEND_URL}/api/contact-form`, {
         method: 'POST',
         headers: {
@@ -33,13 +58,19 @@ const Contact = () => {
         body: JSON.stringify(formData),
       });
 
-      const result = await response.json();
-
       if (response.ok) {
+        // Generate WhatsApp URL with pre-filled message
+        const whatsappNumber = '919246350903';
+        const whatsappMessage = generateWhatsAppMessage();
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+        
         toast({
-          title: 'Message Sent Successfully!',
-          description: 'Thank you for your interest. We will contact you within 24 hours on +91 9246350903',
+          title: 'Opening WhatsApp...',
+          description: 'Please click Send in WhatsApp to submit your inquiry directly to us!',
         });
+        
+        // Open WhatsApp in new tab
+        window.open(whatsappUrl, '_blank');
         
         // Reset form
         setFormData({
@@ -50,15 +81,31 @@ const Contact = () => {
           message: ''
         });
       } else {
-        throw new Error(result.detail || 'Submission failed');
+        throw new Error('Submission failed');
       }
     } catch (error) {
       console.error('Form submission error:', error);
+      // Even if backend fails, still allow WhatsApp submission
+      const whatsappNumber = '919246350903';
+      const whatsappMessage = generateWhatsAppMessage();
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+      
       toast({
-        title: 'Submission Error',
-        description: 'Please call us directly at +91 9246350903 or email ishvachitfund@gmail.com',
-        variant: 'destructive'
+        title: 'Opening WhatsApp...',
+        description: 'Click Send in WhatsApp to submit your inquiry.',
       });
+      
+      window.open(whatsappUrl, '_blank');
+      
+      setFormData({
+        name: '',
+        phone: '',
+        email: '',
+        interestedAmount: '',
+        message: ''
+      });
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -164,11 +211,14 @@ const Contact = () => {
               Fill out the form below and we'll get back to you within 24 hours.
             </p>
             
-            {/* Form Submission Note */}
+            {/* WhatsApp Submission Note */}
             <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-lg mb-6">
-              <p className="text-sm text-green-900 font-medium">
-                ✅ <strong>Form submissions are now active!</strong> Your inquiry will be stored in our database and an email notification will be sent to <strong>ishvachitfund@gmail.com</strong>
-              </p>
+              <div className="flex items-center gap-2">
+                <MessageCircle className="text-green-600 flex-shrink-0" size={20} />
+                <p className="text-sm text-green-900 font-medium">
+                  Your inquiry will be sent directly to our WhatsApp for <strong>instant response!</strong>
+                </p>
+              </div>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -256,10 +306,11 @@ const Contact = () => {
 
               <Button
                 type="submit"
-                className="w-full bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold py-4 text-lg rounded-xl transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-2xl hover:scale-105"
+                disabled={isSubmitting}
+                className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold py-4 text-lg rounded-xl transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-2xl hover:scale-105 disabled:opacity-70 disabled:cursor-not-allowed"
               >
-                <Send className="mr-2" size={22} />
-                Submit Inquiry
+                <MessageCircle className="mr-2" size={22} />
+                {isSubmitting ? 'Processing...' : 'Send via WhatsApp'}
               </Button>
             </form>
           </div>
