@@ -77,8 +77,8 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <Phone size={20} className="text-orange mt-1 flex-shrink-0" />
                 <div>
-                  <p className="text-gray-300 font-semibold">9246350903 (Primary)</p>
-                  <p className="text-gray-400 text-sm">9246350902 (Alternate)</p>
+                  <p className="text-gray-300 font-semibold">+91 9246350903 (Primary)</p>
+                  <p className="text-gray-400 text-sm">+91 9246350902 (Alternate)</p>
                 </div>
               </div>
               <div className="flex items-start space-x-3">
