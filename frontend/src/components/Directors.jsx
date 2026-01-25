@@ -4,16 +4,16 @@ import { Briefcase } from 'lucide-react';
 const Directors = () => {
   const directors = [
     {
-      name: 'Vijay Kumar Agarwal',
-      role: 'Director',
-      description: 'Dedicated leader focused on ethical business practices and fostering long-term client relationships',
-      image: 'https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/36mpqbsr_2.jpg'
-    },
-    {
       name: 'Pavan Kumar Agarwal',
       role: 'Director',
       description: 'Experienced financial professional with a strong commitment to transparency and customer satisfaction',
       image: 'https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/ow1cb9mr_3.jpg'
+    },
+    {
+      name: 'Vijay Kumar Agarwal',
+      role: 'Director',
+      description: 'Dedicated leader focused on ethical business practices and fostering long-term client relationships',
+      image: 'https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/36mpqbsr_2.jpg'
     }
   ];
 
