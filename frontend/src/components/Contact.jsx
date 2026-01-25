@@ -80,10 +80,10 @@ const Contact = () => {
               Get In Touch
             </span>
           </div>
-          <h2 className="text-5xl font-bold text-navy mb-6">
-            <span className="text-navy">Contact</span> Us
+          <h2 className="text-5xl font-bold mb-6">
+            <span className="text-orange">Contact</span> <span className="text-navy">Us</span>
           </h2>
-          <div className="w-32 h-1.5 bg-navy mx-auto mb-8 rounded-full"></div>
+          <div className="w-32 h-1.5 bg-orange mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             Ready to start your financial journey with ISHVA Chit Fund Private Limited? Get in touch with us today.
           </p>
