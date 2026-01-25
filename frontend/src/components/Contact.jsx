@@ -28,7 +28,7 @@ const Contact = () => {
     console.log('Form submitted:', formData);
     toast({
       title: 'Thank You for Your Interest!',
-      description: 'We will contact you within 24 hours on 9246350903',
+      description: 'We will contact you within 24 hours on +91 9246350903',
     });
     // Reset form
     setFormData({
