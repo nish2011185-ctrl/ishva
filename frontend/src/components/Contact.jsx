@@ -44,6 +44,8 @@ const Contact = () => {
     '₹5 Lakhs',
     '₹10 Lakhs',
     '₹25 Lakhs',
+    '₹30 Lakhs',
+    '₹50 Lakhs',
     '₹1 Crore'
   ];
 
