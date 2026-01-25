@@ -18,38 +18,48 @@ const Directors = () => {
   ];
 
   return (
-    <section id="directors" className="py-20 bg-gray-50">
+    <section id="directors" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">
+        <div className="text-center mb-20">
+          <div className="inline-block mb-4">
+            <span className="px-4 py-2 bg-navy-50 text-navy rounded-full text-sm font-semibold border border-navy-200">
+              Leadership
+            </span>
+          </div>
+          <h2 className="text-5xl font-bold text-navy mb-6">
             Our <span className="text-orange">Directors</span>
           </h2>
-          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             Meet the leadership behind ISHVA Chit Fund, committed to excellence and ethical financial services.
           </p>
         </div>
 
         {/* Directors Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
           {directors.map((director, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 p-8 text-center"
+              className="group bg-gradient-to-br from-white to-gray-50 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-10 text-center border border-gray-100 transform hover:-translate-y-2"
             >
-              <div className="inline-flex items-center justify-center w-32 h-32 rounded-full mb-6 overflow-hidden border-4 border-orange">
-                <img 
-                  src={director.image} 
-                  alt={director.name}
-                  className="w-full h-full object-cover"
-                />
+              <div className="relative inline-block mb-8">
+                <div className="w-40 h-40 rounded-full overflow-hidden border-4 border-orange shadow-xl group-hover:scale-110 transition-transform duration-300">
+                  <img 
+                    src={director.image} 
+                    alt={director.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="absolute -bottom-2 -right-2 w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center shadow-lg">
+                  <Briefcase className="text-white" size={24} />
+                </div>
               </div>
-              <h3 className="text-2xl font-bold text-orange mb-2">{director.name}</h3>
-              <div className="flex items-center justify-center text-navy mb-4">
-                <Briefcase size={18} className="mr-2" />
-                <span className="font-semibold">{director.role}</span>
+              <h3 className="text-2xl font-bold text-navy mb-2">{director.name}</h3>
+              <div className="inline-flex items-center justify-center px-4 py-2 bg-orange-50 rounded-full mb-6">
+                <Briefcase size={16} className="mr-2 text-orange" />
+                <span className="font-semibold text-orange text-sm uppercase tracking-wide">{director.role}</span>
               </div>
-              <p className="text-gray-700 leading-relaxed">{director.description}</p>
+              <p className="text-gray-700 leading-relaxed text-lg">{director.description}</p>
             </div>
           ))}
         </div>
