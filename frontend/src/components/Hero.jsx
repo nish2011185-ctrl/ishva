@@ -9,7 +9,7 @@ const Hero = () => {
           {/* Left Content */}
           <div className="space-y-8">
             <div className="inline-block">
-              <span className="px-4 py-2 bg-orange-50 text-orange rounded-full text-sm font-semibold border border-orange-200">
+              <span className="px-4 py-2 bg-gray-100 text-navy rounded-full text-sm font-semibold border border-gray-300">
                 Trusted Financial Partner
               </span>
             </div>
