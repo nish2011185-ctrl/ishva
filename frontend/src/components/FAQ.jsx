@@ -34,7 +34,7 @@ const FAQ = () => {
     },
     {
       question: 'What documents are required to join?',
-      answer: 'To join ISHVA Chit Fund, you will need basic KYC documents including ID proof (Aadhaar, PAN card), address proof, passport-size photographs, and bank account details. Our team will guide you through the complete documentation process.'
+      answer: 'To join ISHVA Chit Fund Private Limited, you will need basic KYC documents including ID proof (Aadhaar, PAN card), address proof, passport-size photographs, and bank account details. Our team will guide you through the complete documentation process.'
     },
     {
       question: 'Can I withdraw my money before the plan matures?',
