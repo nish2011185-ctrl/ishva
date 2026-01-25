@@ -24,11 +24,11 @@ const Hero = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="tel:9246350903"
+                href="tel:+919246350903"
                 className="group inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-semibold rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 shadow-lg"
               >
                 <Phone className="mr-2 group-hover:rotate-12 transition-transform duration-300" size={22} />
-                Call Now: 9246350903
+                Call Now: +91 9246350903
               </a>
               <a
                 href="#contact"
