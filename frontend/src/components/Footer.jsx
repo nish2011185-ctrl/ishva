@@ -101,15 +101,15 @@ const Footer = () => {
         {/* Disclaimer */}
         <div className="pt-8 border-t border-white/10">
           <div className="bg-orange/10 border-l-4 border-orange p-6 rounded-xl mb-8">
-            <p className="text-sm text-gray-300 leading-relaxed">
-              <strong className="text-white">Disclaimer:</strong> ISHVA Chit Fund operates in accordance with applicable laws and regulations. All chit fund plans are subject to terms and conditions. Please read all documents carefully before joining. Past performance is not indicative of future results. We are committed to transparency and ethical business practices.
+            <p className="text-base text-white leading-relaxed">
+              <strong className="text-orange text-lg">Disclaimer:</strong> ISHVA Chit Fund Private Limited operates in accordance with applicable laws and regulations. All chit fund plans are subject to terms and conditions. Please read all documents carefully before joining. Past performance is not indicative of future results. We are committed to transparency and ethical business practices.
             </p>
           </div>
           <div className="text-center">
-            <p className="text-gray-400 text-sm">
-              © {currentYear} <span className="text-white font-semibold">ISHVA Chit Fund</span>. All rights reserved.
+            <p className="text-gray-300 text-base font-semibold">
+              © {currentYear} <span className="text-white font-bold">ISHVA Chit Fund Private Limited</span>. All rights reserved.
             </p>
-            <p className="text-gray-500 text-xs mt-2">
+            <p className="text-gray-400 text-sm mt-2">
               Designed for trust, transparency, and financial growth
             </p>
           </div>
