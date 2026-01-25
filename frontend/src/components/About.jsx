@@ -34,10 +34,10 @@ const About = () => {
               Who We Are
             </span>
           </div>
-          <h2 className="text-5xl font-bold text-navy mb-6">
-            About <span className="text-navy">ISHVA Chit Fund Private Limited</span>
+          <h2 className="text-5xl font-bold mb-6">
+            <span className="text-navy">About</span> <span className="text-orange">ISHVA</span> <span className="text-navy">Chit Fund</span> <span className="text-orange">Private Limited</span>
           </h2>
-          <div className="w-32 h-1.5 bg-navy mx-auto mb-8 rounded-full"></div>
+          <div className="w-32 h-1.5 bg-orange mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             ISHVA Chit Fund Private Limited is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
           </p>
