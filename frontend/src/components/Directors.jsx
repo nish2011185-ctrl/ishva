@@ -6,14 +6,12 @@ const Directors = () => {
     {
       name: 'Vijay Kumar Agarwal',
       role: 'Director',
-      designation: 'Main Director',
       description: 'Dedicated leader focused on ethical business practices and fostering long-term client relationships',
       image: 'https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/36mpqbsr_2.jpg'
     },
     {
       name: 'Pavan Kumar Agarwal',
       role: 'Director',
-      designation: 'Co-Director',
       description: 'Experienced financial professional with a strong commitment to transparency and customer satisfaction',
       image: 'https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/ow1cb9mr_3.jpg'
     }
@@ -42,30 +40,17 @@ const Directors = () => {
           {directors.map((director, index) => (
             <div
               key={index}
-              className={`group bg-gradient-to-br from-white to-gray-50 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-10 text-center border transform hover:-translate-y-2 ${
-                index === 0 ? 'border-2 border-orange' : 'border border-gray-100'
-              }`}
+              className="group bg-gradient-to-br from-white to-gray-50 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 p-10 text-center border border-gray-100 transform hover:-translate-y-2"
             >
-              {index === 0 && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg">
-                    Main Director
-                  </span>
-                </div>
-              )}
               <div className="relative inline-block mb-8">
-                <div className={`w-40 h-40 rounded-full overflow-hidden shadow-xl group-hover:scale-110 transition-transform duration-300 ${
-                  index === 0 ? 'border-4 border-orange' : 'border-4 border-gray-300'
-                }`}>
+                <div className="w-40 h-40 rounded-full overflow-hidden border-4 border-orange shadow-xl group-hover:scale-110 transition-transform duration-300">
                   <img 
                     src={director.image} 
                     alt={director.name}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className={`absolute -bottom-2 -right-2 w-14 h-14 rounded-full flex items-center justify-center shadow-lg ${
-                  index === 0 ? 'bg-gradient-to-br from-orange-500 to-orange-600' : 'bg-gradient-to-br from-gray-400 to-gray-500'
-                }`}>
+                <div className="absolute -bottom-2 -right-2 w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center shadow-lg">
                   <Briefcase className="text-white" size={24} />
                 </div>
               </div>
