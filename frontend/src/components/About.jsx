@@ -26,32 +26,37 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-gray-50">
+    <section id="about" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">
+        <div className="text-center mb-20">
+          <div className="inline-block mb-4">
+            <span className="px-4 py-2 bg-navy-50 text-navy rounded-full text-sm font-semibold border border-navy-200">
+              Who We Are
+            </span>
+          </div>
+          <h2 className="text-5xl font-bold text-navy mb-6">
             About <span className="text-orange">ISHVA Chit Fund</span>
           </h2>
-          <div className="w-24 h-1 bg-orange mx-auto mb-6"></div>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             ISHVA Chit Fund is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
           </p>
         </div>
 
         {/* Feature Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
           {features.map((feature, index) => {
             const Icon = feature.icon;
             return (
               <div
                 key={index}
-                className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 text-center"
+                className="group bg-gradient-to-br from-white to-gray-50 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 text-center border border-gray-100 hover:border-orange-200 transform hover:-translate-y-2"
               >
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-orange-100 rounded-full mb-4">
-                  <Icon className="text-orange" size={32} />
+                <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-orange-100 to-orange-50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Icon className="text-orange" size={36} />
                 </div>
-                <h3 className="text-xl font-semibold text-navy mb-2">{feature.title}</h3>
-                <p className="text-gray-600">{feature.description}</p>
+                <h3 className="text-xl font-bold text-navy mb-3">{feature.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{feature.description}</p>
               </div>
             );
           })}
