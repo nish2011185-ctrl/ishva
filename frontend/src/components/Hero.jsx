@@ -46,13 +46,13 @@ const Hero = () => {
                     <Phone size={18} className="text-orange" />
                   </div>
                   <div>
-                    <p className="text-navy font-bold text-lg">9246350903</p>
+                    <p className="text-navy font-bold text-lg">+91 9246350903</p>
                     <p className="text-sm text-gray-500">Primary Contact</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-3 ml-1">
                   <Phone size={16} className="text-gray-400" />
-                  <span className="text-gray-600 text-sm">9246350902 (Alternate)</span>
+                  <span className="text-gray-600 text-sm">+91 9246350902 (Alternate)</span>
                 </div>
               </div>
             </div>
