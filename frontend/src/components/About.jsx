@@ -63,11 +63,19 @@ const About = () => {
         </div>
 
         {/* Mission Statement */}
-        <div className="mt-16 bg-white p-8 rounded-xl shadow-md">
-          <h3 className="text-2xl font-bold text-orange mb-4 text-center">Our Mission</h3>
-          <p className="text-gray-700 text-center max-w-4xl mx-auto leading-relaxed">
-            To empower individuals and families by providing accessible, transparent, and secure chit fund services that foster financial growth and stability. We are committed to building trust through ethical practices, exceptional service, and a customer-first approach.
-          </p>
+        <div className="relative">
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-500/5 to-orange-500/5 rounded-3xl transform -rotate-1"></div>
+          <div className="relative bg-white p-12 rounded-3xl shadow-xl border border-gray-100">
+            <div className="text-center max-w-4xl mx-auto">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-orange-100 to-orange-50 rounded-2xl mb-6">
+                <Award className="text-orange" size={32} />
+              </div>
+              <h3 className="text-3xl font-bold text-navy mb-6">Our Mission</h3>
+              <p className="text-gray-700 text-lg leading-relaxed">
+                To empower individuals and families by providing accessible, transparent, and secure chit fund services that foster financial growth and stability. We are committed to building trust through ethical practices, exceptional service, and a customer-first approach.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
