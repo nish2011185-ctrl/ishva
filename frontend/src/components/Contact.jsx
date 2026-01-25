@@ -85,7 +85,7 @@ const Contact = () => {
           </h2>
           <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Ready to start your financial journey with ISHVA Chit Fund? Get in touch with us today.
+            Ready to start your financial journey with ISHVA Chit Fund Private Limited? Get in touch with us today.
           </p>
         </div>
 
