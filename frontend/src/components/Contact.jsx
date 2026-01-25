@@ -20,24 +20,46 @@ const Contact = () => {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // IMPORTANT NOTE: Currently form submissions are stored locally (browser console)
-    // To receive submissions via email, backend integration is required
-    // Form will be sent to: ishvachitfund@gmail.com (after backend setup)
-    console.log('Form submitted:', formData);
-    toast({
-      title: 'Thank You for Your Interest!',
-      description: 'We will contact you within 24 hours on +91 9246350903',
-    });
-    // Reset form
-    setFormData({
-      name: '',
-      phone: '',
-      email: '',
-      interestedAmount: '',
-      message: ''
-    });
+    
+    try {
+      // Call backend API
+      const response = await fetch(`${process.env.REACT_APP_BACKEND_URL}/api/contact-form`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        toast({
+          title: 'Message Sent Successfully!',
+          description: 'Thank you for your interest. We will contact you within 24 hours on +91 9246350903',
+        });
+        
+        // Reset form
+        setFormData({
+          name: '',
+          phone: '',
+          email: '',
+          interestedAmount: '',
+          message: ''
+        });
+      } else {
+        throw new Error(result.detail || 'Submission failed');
+      }
+    } catch (error) {
+      console.error('Form submission error:', error);
+      toast({
+        title: 'Submission Error',
+        description: 'Please call us directly at +91 9246350903 or email ishvachitfund@gmail.com',
+        variant: 'destructive'
+      });
+    }
   };
 
   const amountOptions = [
