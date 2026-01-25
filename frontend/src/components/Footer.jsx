@@ -16,7 +16,7 @@ const Footer = () => {
               className="h-20 w-auto mb-6"
             />
             <p className="text-gray-300 leading-relaxed mb-6 text-lg">
-              Your trusted partner for secure and transparent chit fund services. Building financial futures together with ethical practices and customer-first approach.
+              Your trusted partner for secure and transparent chit fund services. ISHVA Chit Fund Private Limited - Building financial futures together with ethical practices and customer-first approach.
             </p>
             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
               <p className="text-orange font-bold text-sm mb-3 uppercase tracking-wide">Primary Contact</p>
