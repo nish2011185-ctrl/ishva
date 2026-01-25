@@ -92,10 +92,10 @@ const Services = () => {
               Our Services
             </span>
           </div>
-          <h2 className="text-5xl font-bold text-navy mb-6">
-            Chit Fund <span className="text-navy">Plans</span>
+          <h2 className="text-5xl font-bold mb-6">
+            <span className="text-orange">Chit Fund</span> <span className="text-navy">Plans</span>
           </h2>
-          <div className="w-32 h-1.5 bg-navy mx-auto mb-8 rounded-full"></div>
+          <div className="w-32 h-1.5 bg-orange mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             Choose from our range of chit fund plans designed to meet your financial needs. All plans run for 20 months with secure and transparent operations.
           </p>
