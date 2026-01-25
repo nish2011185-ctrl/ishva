@@ -161,6 +161,44 @@ async def get_status_checks():
     
     return status_checks
 
+# Contact Form Submission Endpoint
+@api_router.post("/contact-form")
+async def submit_contact_form(form_data: ContactFormSubmission):
+    """
+    Handle contact form submissions
+    - Stores in database
+    - Prepares email notification for ishvachitfund@gmail.com
+    """
+    try:
+        # Store in database
+        submission_doc = {
+            "id": str(uuid.uuid4()),
+            "name": form_data.name,
+            "phone": form_data.phone,
+            "email": form_data.email,
+            "interestedAmount": form_data.interestedAmount,
+            "message": form_data.message,
+            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "status": "new"
+        }
+        
+        await db.contact_submissions.insert_one(submission_doc)
+        logger.info(f"Contact form stored in database: {form_data.name}")
+        
+        # Send email notification
+        email_sent = await send_email(form_data)
+        
+        return {
+            "success": True,
+            "message": "Thank you for your interest! We will contact you within 24 hours on +91 9246350903",
+            "stored": True,
+            "email_prepared": email_sent
+        }
+        
+    except Exception as e:
+        logger.error(f"Error processing contact form: {str(e)}")
+        raise HTTPException(status_code=500, detail="Error processing your request. Please call +91 9246350903")
+
 # Include the router in the main app
 app.include_router(api_router)
 
