@@ -165,10 +165,9 @@ const Contact = () => {
             </p>
             
             {/* Form Submission Note */}
-            <div className="bg-orange-50 border-l-4 border-orange p-4 rounded-lg mb-6">
-              <p className="text-sm text-navy font-medium">
-                📧 <strong>Note:</strong> Form submissions are currently displayed in the browser console. 
-                To receive emails at <strong>ishvachitfund@gmail.com</strong>, backend integration is required.
+            <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-lg mb-6">
+              <p className="text-sm text-green-900 font-medium">
+                ✅ <strong>Form submissions are now active!</strong> Your inquiry will be stored in our database and an email notification will be sent to <strong>ishvachitfund@gmail.com</strong>
               </p>
             </div>
 
