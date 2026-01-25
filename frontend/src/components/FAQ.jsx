@@ -84,10 +84,10 @@ const FAQ = () => {
             Our team is here to help. Contact us for personalized assistance.
           </p>
           <a
-            href="tel:9246350903"
+            href="tel:+919246350903"
             className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold rounded-xl hover:shadow-2xl hover:scale-105 transition-all duration-300"
           >
-            Call Us: 9246350903
+            Call Us: +91 9246350903
           </a>
         </div>
       </div>
