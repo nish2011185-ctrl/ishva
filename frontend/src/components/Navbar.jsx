@@ -19,17 +19,17 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo with Business Name */}
-          <div className="flex items-center space-x-3">
-            <div className="bg-white p-2 rounded-lg shadow-sm">
+          <div className="flex items-center space-x-4">
+            <div className="bg-white p-3 rounded-xl shadow-md">
               <img 
                 src="https://customer-assets.emergentagent.com/job_rishva-trusted/artifacts/la2rb6nb_WhatsApp%20Image%202026-01-24%20at%2019.09.28.jpeg" 
                 alt="ISHVA Chit Fund" 
-                className="h-12 w-auto"
+                className="h-16 w-auto"
               />
             </div>
             <div className="flex flex-col">
               <h1 className="text-2xl font-bold text-navy leading-tight">ISHVA Chit Fund</h1>
-              <p className="text-xs font-semibold text-gray-600">Private Limited</p>
+              <p className="text-sm font-semibold text-gray-600">Private Limited</p>
             </div>
           </div>
 
