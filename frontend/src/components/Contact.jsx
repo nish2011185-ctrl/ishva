@@ -85,8 +85,8 @@ const Contact = () => {
                     <Phone className="text-white" size={26} />
                   </div>
                   <div>
-                    <a href="tel:9246350903" className="text-3xl font-bold hover:text-orange transition-colors duration-300">
-                      9246350903
+                    <a href="tel:+919246350903" className="text-3xl font-bold hover:text-orange transition-colors duration-300">
+                      +91 9246350903
                     </a>
                     <p className="text-gray-400 text-sm mt-1">Call us for immediate assistance</p>
                   </div>
@@ -101,8 +101,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-400">Alternate Number</p>
-                    <a href="tel:9246350902" className="text-lg font-semibold hover:text-orange transition-colors duration-300">
-                      9246350902
+                    <a href="tel:+919246350902" className="text-lg font-semibold hover:text-orange transition-colors duration-300">
+                      +91 9246350902
                     </a>
                   </div>
                 </div>
