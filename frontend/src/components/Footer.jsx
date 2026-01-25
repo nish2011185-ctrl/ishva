@@ -20,8 +20,8 @@ const Footer = () => {
             </p>
             <div className="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
               <p className="text-orange font-bold text-sm mb-3 uppercase tracking-wide">Primary Contact</p>
-              <a href="tel:9246350903" className="text-3xl font-bold hover:text-orange transition-colors duration-300 block mb-2">
-                9246350903
+              <a href="tel:+919246350903" className="text-3xl font-bold hover:text-orange transition-colors duration-300 block mb-2">
+                +91 9246350903
               </a>
               <p className="text-gray-400 text-sm">Available Mon-Sat, 9 AM - 6 PM</p>
             </div>
