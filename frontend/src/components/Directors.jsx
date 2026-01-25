@@ -31,7 +31,7 @@ const Directors = () => {
           </h2>
           <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Meet the leadership behind ISHVA Chit Fund, committed to excellence and ethical financial services.
+            Meet the leadership behind ISHVA Chit Fund Private Limited, committed to excellence and ethical financial services.
           </p>
         </div>
 
