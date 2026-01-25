@@ -30,14 +30,14 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-20">
           <div className="inline-block mb-4">
-            <span className="px-4 py-2 bg-navy-50 text-navy rounded-full text-sm font-semibold border border-navy-200">
+            <span className="px-4 py-2 bg-gray-100 text-navy rounded-full text-sm font-semibold border border-gray-300">
               Who We Are
             </span>
           </div>
           <h2 className="text-5xl font-bold text-navy mb-6">
-            About <span className="text-orange">ISHVA Chit Fund Private Limited</span>
+            About <span className="text-navy">ISHVA Chit Fund Private Limited</span>
           </h2>
-          <div className="w-32 h-1.5 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-8 rounded-full"></div>
+          <div className="w-32 h-1.5 bg-navy mx-auto mb-8 rounded-full"></div>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             ISHVA Chit Fund Private Limited is a trusted name in financial services, dedicated to providing secure and transparent chit fund solutions. With years of experience and a commitment to ethical practices, we help individuals and families achieve their financial aspirations through reliable and well-structured chit fund plans.
           </p>
