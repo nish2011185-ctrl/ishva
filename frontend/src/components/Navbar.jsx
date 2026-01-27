@@ -28,7 +28,7 @@ const Navbar = () => {
               />
             </div>
             <div className="flex flex-col">
-              <h1 className="text-2xl font-bold text-navy leading-tight">ISHVA Chit Fund</h1>
+              <h1 className="text-2xl font-bold text-navy leading-tight tracking-wide">ISHVA CHIT FUND</h1>
               <p className="text-sm font-semibold text-gray-600">Private Limited</p>
             </div>
           </div>
